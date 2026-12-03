@@ -1,0 +1,5 @@
+file = open("sample.txt", "w")
+file.write("Checking close method")
+print("Before closing:", file.closed)
+file.close()
+print("After closing:", file.closed)

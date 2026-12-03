@@ -1,0 +1,5 @@
+text = input("Enter text: ")
+file = open("user_text.txt", "w")
+file.write(text)
+file.close()
+print("Text saved successfully.")

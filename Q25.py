@@ -1,0 +1,5 @@
+file = open("sample.txt", "w+")
+file.write("Python w+ mode")
+file.seek(0)
+print(file.read())
+file.close()
